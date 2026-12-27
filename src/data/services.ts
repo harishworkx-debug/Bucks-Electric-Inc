@@ -59,7 +59,7 @@ export const SERVICES: Service[] = [
       'Diagnosis and repair for dead outlets, flickering lights, tripping breakers, and faulty switches in Rapid City homes and businesses.',
     metaTitle: 'Electrical Repair in Rapid City, SD | Bucks Electric',
     metaDescription:
-      'Need electrical repair in Rapid City? Contact Bucks Electric for professional diagnosis and electrical repair solutions.',
+    'Need electrical repair in Rapid City, SD? Call Bucks Electric for circuit breaker repair, breaker replacement, faulty outlets, and flickering light diagnostics.',
     heading: 'Electrical Repair in Rapid City, SD',
     intro: [
       'When an electrical problem stops something from working, or makes it behave strangely, it needs attention before it becomes a safety issue. Bucks Electric provides dependable electrical repair and emergency electrical repair in Rapid City, South Dakota, operating from our central shop at 1720A Samco Rd.',
@@ -405,7 +405,7 @@ export const SERVICES: Service[] = [
       'Indoor and outdoor lighting installed for ceilings, entrances, walkways, and yards at Rapid City properties.',
     metaTitle: 'Lighting Installation Rapid City, SD | Bucks Electric',
     metaDescription:
-      'Upgrade your property with professional lighting installation in Rapid City, SD. Contact Bucks Electric for details.',
+    'Professional lighting installation in Rapid City, SD: ceiling light fixtures, recessed and pot lighting, LED upgrades, and outdoor lighting. Call Bucks Electric.',
     heading: 'Lighting Installation in Rapid City, SD',
     intro: [
       'Thoughtful lighting completely changes how a living space or commercial facility functions and feels. Bucks Electric provides professional lighting installation across Rapid City, South Dakota, from recessed LED conversions and statement chandeliers to durable outdoor security lighting.',
@@ -990,7 +990,7 @@ export const SERVICES: Service[] = [
       'Home electric vehicle charger installation for Rapid City garages and driveways, including a check of your panel capacity.',
     metaTitle: 'EV Charger Installation Rapid City, SD | Bucks Electric',
     metaDescription:
-      'Planning to install an EV charging station? Contact Bucks Electric about EV charger installation in Rapid City.',
+    'Level 2 EV charger installation in Rapid City, SD. Home EV charging, Tesla-compatible wall connectors, and dedicated 240V circuits by Bucks Electric.',
     heading: 'EV Charger Installation in Rapid City, SD',
     intro: [
       'A dedicated Level 2 EV charging station at your Rapid City home transforms electric vehicle ownership, providing fast, overnight replenishment so you always start the day with maximum range. Bucks Electric delivers certified, code-compliant EV charger installations throughout Rapid City and Pennington County.',
@@ -1127,7 +1127,7 @@ export const SERVICES: Service[] = [
       'Standby and portable generator connections for Rapid City homes and businesses that need backup power.',
     metaTitle: 'Generator Installation Rapid City, SD | Bucks Electric',
     metaDescription:
-      'Explore backup generator installation options for your property in Rapid City. Contact Bucks Electric for assistance.',
+    'Standby and whole-home generator installation in Rapid City, SD. Transfer switches and residential backup power systems installed by Bucks Electric.',
     heading: 'Generator Installation in Rapid City, SD',
     intro: [
       'Severe weather in the Black Hills—from heavy winter blizzards and ice storms to summer high winds—can knock out electrical utility power for hours or days. A properly installed backup generator protects your family from freezing temperatures, keeps well pumps and medical equipment running, and prevents costly food spoilage.',
