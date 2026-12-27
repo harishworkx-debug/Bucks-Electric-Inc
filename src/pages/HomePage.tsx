@@ -322,9 +322,9 @@ const SAFETY_TIPS = [
 
 export function HomePage() {
   useSeo({
-    title: 'Bucks Electric | Electrician in Rapid City, SD',
+    title: "Buck's Electric Inc. | Electrician in Rapid City, SD",
     description:
-      'Looking for an experienced electrician in Rapid City, SD? Contact Bucks Electric for professional electrical services, installations, repairs and commercial electrical work.',
+      "Looking for an electrician in Rapid City, SD? Buck's Electric provides residential and commercial electrical repairs, panel upgrades, wiring, lighting, EV chargers and generator installation.",
     path: '/',
     jsonLd: [localBusinessSchema, organizationSchema, websiteSchema, faqPageSchema(HOME_FAQS)],
   });
@@ -393,7 +393,7 @@ export function HomePage() {
               Licensed Electrical Contractor • Rapid City & Black Hills
             </div>
             <h1 className="text-4xl leading-[1.12] sm:text-5xl lg:text-6xl font-extrabold tracking-tight">
-              Trusted Electrical Contractor in Rapid City, South Dakota
+              Residential &amp; Commercial Electrical Contractor in Rapid City, SD
             </h1>
             <p className="max-w-2xl text-lg leading-relaxed text-navy-100 sm:text-xl">
               Bucks Electric provides electrical contracting services for residential, commercial and light industrial properties in Rapid City, South Dakota, and surrounding Black Hills communities. Whether you are planning an electrical installation, upgrading an existing electrical panel, addressing wiring concerns or working on a commercial property, our team can help you discuss the right electrical solution for your project.

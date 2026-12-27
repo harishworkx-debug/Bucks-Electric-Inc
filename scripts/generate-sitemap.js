@@ -41,8 +41,6 @@ for (const page of staticPages) {
   xml += `  <url>
     <loc>${BASE_URL}${page.path === '/' ? '/' : page.path}</loc>
     <lastmod>${TODAY}</lastmod>
-    <changefreq>${page.changefreq}</changefreq>
-    <priority>${page.priority}</priority>
   </url>
 `;
 }
@@ -54,8 +52,6 @@ for (const slug of serviceSlugs) {
   xml += `  <url>
     <loc>${BASE_URL}/${slug}</loc>
     <lastmod>${TODAY}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
 `;
 }
@@ -67,8 +63,6 @@ for (const slug of areaSlugs) {
   xml += `  <url>
     <loc>${BASE_URL}/${slug}</loc>
     <lastmod>${TODAY}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>${slug.includes('rapid-city') ? '0.85' : '0.8'}</priority>
   </url>
 `;
 }
